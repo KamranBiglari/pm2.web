@@ -29,7 +29,7 @@
   "dependencies": {
     "@pm2.web/mongoose-models": "*",
     "@pm2.web/typings": "*",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "bytes-iec": "^3.1.1",
     "dotenv": "^16.4.5",
     "pm2": "^5.4.0",
